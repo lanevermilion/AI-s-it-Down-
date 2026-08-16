@@ -1,0 +1,7 @@
+{
+  "name": "AI Server Capacity",
+  "description": "Real-time AI server capacity and status monitor for Gemini, Claude, and ChatGPT with glanceable home screen widgets and AI root cause diagnosis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

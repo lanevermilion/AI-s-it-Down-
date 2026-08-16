@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- DeepSeek Whale / Wave icon -->
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M3,13c0,-3.3 2.7,-6 6,-6c2.5,0 4.6,1.5 5.5,3.7c1,-0.4 2.2,-0.7 3.5,-0.7c2.5,0 4.5,1.5 5.5,3.5c-0.8,3.7 -4.1,6.5 -8,6.5c-4.4,0 -8,-3.1 -8.5,-7z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M18,9c1.5,-2 4,-3 6,-3c-1,2 -1.5,3.5 -2,5c-1.2,-0.8 -2.6,-1.5 -4,-2z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M7,12m-1,0a1,1 0,1 1,2 0a1,1 0,1 1,-2 0" />
+</vector>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AI Server Capacity</string>
+    <string name="widget_multi_title">AI Server Status (Multi)</string>
+    <string name="widget_multi_desc">Glanceable real-time capacity and status for Gemini, Claude, and ChatGPT</string>
+    <string name="widget_single_title">AI Server Status (Single)</string>
+    <string name="widget_single_desc">Focused real-time capacity and latency gauge for selected AI service</string>
+</resources>

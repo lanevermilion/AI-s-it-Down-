@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <!-- Header -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:layout_toStartOf="@+id/widget_btn_refresh"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/widget_header_icon"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@drawable/ic_gemini"
+                android:contentDescription="Icon" />
+
+            <TextView
+                android:id="@+id/widget_header_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:text="AI SERVER CAPACITY"
+                android:textColor="#94A3B8"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08" />
+
+            <TextView
+                android:id="@+id/widget_updated_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:text="• Live"
+                android:textColor="#38BDF8"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/widget_btn_refresh"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/widget_btn_bg"
+            android:padding="5dp"
+            android:src="@drawable/ic_refresh_white"
+            android:contentDescription="Refresh status" />
+    </RelativeLayout>
+
+    <!-- Services Container (Supports 1, 2, 3, or 4 Slots Dynamically) -->
+    <LinearLayout
+        android:id="@+id/widget_slots_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:baselineAligned="false">
+
+        <!-- Slot 1 -->
+        <LinearLayout
+            android:id="@+id/widget_slot_1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/widget_card_item_bg"
+            android:orientation="vertical"
+            android:padding="6dp"
+            android:gravity="center_horizontal">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/widget_icon_1"
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_alignParentStart="true"
+                    android:src="@drawable/ic_gemini"
+                    android:contentDescription="Service 1" />
+
+                <ImageView
+                    android:id="@+id/widget_dot_1"
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/widget_status_dot_green"
+                    android:contentDescription="Status dot" />
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/widget_title_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="Gemini"
+                android:textColor="#F8FAFC"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="end" />
+
+            <TextView
+                android:id="@+id/widget_cap_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="32%"
+                android:textColor="#38BDF8"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/widget_status_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Optimal"
+                android:textColor="#10B981"
+                android:textSize="9.5sp"
+                android:maxLines="1" />
+
+            <TextView
+                android:id="@+id/widget_latency_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="140ms"
+                android:textColor="#64748B"
+                android:textSize="9.5sp" />
+        </LinearLayout>
+
+        <!-- Slot 2 -->
+        <LinearLayout
+            android:id="@+id/widget_slot_2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginStart="2dp"
+            android:layout_marginEnd="2dp"
+            android:background="@drawable/widget_card_item_bg"
+            android:orientation="vertical"
+            android:padding="6dp"
+            android:gravity="center_horizontal">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/widget_icon_2"
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_alignParentStart="true"
+                    android:src="@drawable/ic_claude"
+                    android:contentDescription="Service 2" />
+
+                <ImageView
+                    android:id="@+id/widget_dot_2"
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/widget_status_dot_green"
+                    android:contentDescription="Status dot" />
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/widget_title_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="Claude"
+                android:textColor="#F8FAFC"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="end" />
+
+            <TextView
+                android:id="@+id/widget_cap_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="45%"
+                android:textColor="#FBBF24"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/widget_status_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Optimal"
+                android:textColor="#10B981"
+                android:textSize="9.5sp"
+                android:maxLines="1" />
+
+            <TextView
+                android:id="@+id/widget_latency_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="210ms"
+                android:textColor="#64748B"
+                android:textSize="9.5sp" />
+        </LinearLayout>
+
+        <!-- Slot 3 -->
+        <LinearLayout
+            android:id="@+id/widget_slot_3"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginStart="2dp"
+            android:layout_marginEnd="2dp"
+            android:background="@drawable/widget_card_item_bg"
+            android:orientation="vertical"
+            android:padding="6dp"
+            android:gravity="center_horizontal">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/widget_icon_3"
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_alignParentStart="true"
+                    android:src="@drawable/ic_chatgpt"
+                    android:contentDescription="Service 3" />
+
+                <ImageView
+                    android:id="@+id/widget_dot_3"
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/widget_status_dot_green"
+                    android:contentDescription="Status dot" />
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/widget_title_3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="ChatGPT"
+                android:textColor="#F8FAFC"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="end" />
+
+            <TextView
+                android:id="@+id/widget_cap_3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="58%"
+                android:textColor="#10B981"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/widget_status_3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Optimal"
+                android:textColor="#10B981"
+                android:textSize="9.5sp"
+                android:maxLines="1" />
+
+            <TextView
+                android:id="@+id/widget_latency_3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="280ms"
+                android:textColor="#64748B"
+                android:textSize="9.5sp" />
+        </LinearLayout>
+
+        <!-- Slot 4 -->
+        <LinearLayout
+            android:id="@+id/widget_slot_4"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginStart="3dp"
+            android:background="@drawable/widget_card_item_bg"
+            android:orientation="vertical"
+            android:padding="6dp"
+            android:gravity="center_horizontal"
+            android:visibility="gone">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/widget_icon_4"
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_alignParentStart="true"
+                    android:src="@drawable/ic_deepseek"
+                    android:contentDescription="Service 4" />
+
+                <ImageView
+                    android:id="@+id/widget_dot_4"
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/widget_status_dot_green"
+                    android:contentDescription="Status dot" />
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/widget_title_4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="DeepSeek"
+                android:textColor="#F8FAFC"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="end" />
+
+            <TextView
+                android:id="@+id/widget_cap_4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="48%"
+                android:textColor="#38BDF8"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/widget_status_4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Optimal"
+                android:textColor="#10B981"
+                android:textSize="9.5sp"
+                android:maxLines="1" />
+
+            <TextView
+                android:id="@+id/widget_latency_4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="180ms"
+                android:textColor="#64748B"
+                android:textSize="9.5sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Bottom Alert / Banner -->
+    <TextView
+        android:id="@+id/widget_incident_banner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:background="@drawable/widget_card_item_bg"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:paddingTop="3dp"
+        android:paddingBottom="3dp"
+        android:text="⚡ All AI systems operational • Normal capacity"
+        android:textColor="#94A3B8"
+        android:textSize="9.5sp"
+        android:singleLine="true"
+        android:ellipsize="end" />
+</LinearLayout>
